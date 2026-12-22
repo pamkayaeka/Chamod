@@ -5,9 +5,13 @@
     <title>Install App</title>
 </head>
 <body style="display:flex; justify-content:center; align-items:center; height:100vh; font-family:sans-serif; background:#111;">
-    <a href="itms-services://?action=download-manifest&url=https://githubusercontent.com" 
+    <a id="installBtn" href="#" 
        style="padding:20px 40px; background:#007AFF; color:white; text-decoration:none; border-radius:12px; font-size:20px; font-weight:bold;">
        Install App
     </a>
+    <script>
+        const manifestUrl = window.location.href.replace(/\/[^\/]*$/, '') + '/manifest.plist';
+        document.getElementById('installBtn').href = 'itms-services://?action=download-manifest&url=' + encodeURIComponent(manifestUrl);
+    </script>
 </body>
 </html>
