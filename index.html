@@ -5,9 +5,12 @@
     <title>Install App</title>
 </head>
 <body style="display:flex; justify-content:center; align-items:center; height:100vh; font-family:sans-serif; background:#111;">
-    <a href="itms-services://?action=download-manifest&url=https://github.io/pamkayaeka.github.io/Chamod/manifest.plist" 
-       style="padding:20px 40px; background:#007AFF; color:white; text-decoration:none; border-radius:12px; font-size:20px; font-weight:bold;">
+    <a id="btn" href="" style="padding:20px 40px; background:#007AFF; color:white; text-decoration:none; border-radius:12px; font-size:20px; font-weight:bold;">
        Install App
     </a>
+    <script>
+        var u = "https://" + "pamkayaeka.github.io" + "/Chamod/manifest.plist";
+        document.getElementById("btn").setAttribute("href", "itms-services://?action=download-manifest&url=" + u);
+    </script>
 </body>
 </html>
